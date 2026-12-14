@@ -1,84 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A modern weather application with live weather and forecasts.">
-    <title>Weatherly | Weather App</title>
+    <title>Dorian Jeff De Meyo Tchuente | Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
+
 <body>
+    <header>
 
-    <main class="weather-app">
+        <h1>Dorian Jeff De Meyo Tchuente</h1>
 
-        <header class="app-header">
-            <h1>Weatherly<span>.</span></h1>
-            <p>Your daily weather companion</p>
-        </header>
+        <p>Future Software Developer</p>
 
-        <section class="search-section">
-            <form id="search-form">
-                <input
-                    type="text"
-                    id="city-input"
-                    placeholder="Search for a city..."
-                    aria-label="City name"
-                    required
-                >
-                <button type="submit">Search</button>
-            </form>
-            <p id="message" role="status"></p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section id="hero">
+        <img src="images/imageprofile.jpeg" alt="Profile Photo" class="profile-image">
+        <h1>Hello, I'm Jeff Tchuente</h1>
+        <p>
+            I'm a future software developer passionate about technology, programming and artificial intelgence.
+        </p>
+        <p class="hero-description">
+            I am currently developing my skills in web development and programming while building projects to grow my experience.
+        </p>
+        <a href="#projects">View my Projects</a>
+        <div class="social-links">
+            <a href="https://github.com/JEFF691492" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/jeff-tchuente" target="_blank">LinkedIn</a>
+        </div>
+    </section>
+
+    <main>
+
+        <section id="about">
+
+            <h2> About Me</h2>
+        <p>
+            Hello! My name is Dorian Jeff De Meyo Tchuente.
+            I am an inspiring software developer interested in web development,programming, and technology.
+            I'm currently developing skills in HTML, CSS and JavaScript to improve my knowledge and experience.
+
+        </p>
+        <p>
+            My goal is to grow as a software developer, learn new technologies and contribute to creating meaningful digital solutions.
+        </p>
         </section>
+        
+        <section id="skills">
 
-        <section class="current-weather" id="current-weather">
-            <div class="location">
-                <h2 id="city-name">Hannover</h2>
-                <p id="current-date">Loading date...</p>
-            </div>
-
-            <div class="weather-main">
-                <div>
-                    <p class="temperature" id="temperature">--°</p>
-                    <p id="weather-description">Search for a city</p>
-                </div>
-                <div class="weather-icon" id="weather-icon">🌤️</div>
-            </div>
-
-            <div class="weather-details">
-                <div class="detail-card">
-                    <span>💧</span>
-                    <p>Humidity</p>
-                    <strong id="humidity">--%</strong>
-                </div>
-
-                <div class="detail-card">
-                    <span>💨</span>
-                    <p>Wind speed</p>
-                    <strong id="wind">-- km/h</strong>
-                </div>
-
-                <div class="detail-card">
-                    <span>🌡️</span>
-                    <p>Feels like</p>
-                    <strong id="feels-like">--°</strong>
-                </div>
-            </div>
+            <h2> skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>            
+            </ul>
+        
+        
         </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <article>
+                <img src="images/portfolio-project.png" alt="Portfolio Project Screenshot" class="project-image">
+                <h3>Personal Porfolio</h3>
+                <p>
+                    A personal portfolio website built with HTML and CSS.
+                </p>
 
-        <section class="forecast-section">
-            <h2>5-Day Forecast</h2>
-            <div class="forecast-container" id="forecast">
-                <p>Forecast will appear here.</p>
-            </div>
-        </section>
+                <a href="#">View Project</a>
+            </article>
+        </section> 
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>
+                Feel free to contact me for any questions or opportunities.
+            </p>
+            <a href="https://www.email.com/doriandemeyo@gmail.com" target="_blank">Email</a>
 
-        <footer>
-            <p>Weather data provided by Open-Meteo</p>
-            <p>Built with HTML, CSS and JavaScript.</p>
-        </footer>
+        </section> 
 
-    </main>
+    </main> 
+    <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
 
 </body>
 </html>

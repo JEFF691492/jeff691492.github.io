@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern weather application with live weather and forecasts.">
+    <title>Weatherly | Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="weather-app">
+
+        <header class="app-header">
+            <h1>Weatherly<span>.</span></h1>
+            <p>Your daily weather companion</p>
+        </header>
+
+        <section class="search-section">
+            <form id="search-form">
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Search for a city..."
+                    aria-label="City name"
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+            <p id="message" role="status"></p>
+        </section>
+
+        <section class="current-weather" id="current-weather">
+            <div class="location">
+                <h2 id="city-name">Hannover</h2>
+                <p id="current-date">Loading date...</p>
+            </div>
+
+            <div class="weather-main">
+                <div>
+                    <p class="temperature" id="temperature">--°</p>
+                    <p id="weather-description">Search for a city</p>
+                </div>
+                <div class="weather-icon" id="weather-icon">🌤️</div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-card">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <strong id="humidity">--%</strong>
+                </div>
+
+                <div class="detail-card">
+                    <span>💨</span>
+                    <p>Wind speed</p>
+                    <strong id="wind">-- km/h</strong>
+                </div>
+
+                <div class="detail-card">
+                    <span>🌡️</span>
+                    <p>Feels like</p>
+                    <strong id="feels-like">--°</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast-section">
+            <h2>5-Day Forecast</h2>
+            <div class="forecast-container" id="forecast">
+                <p>Forecast will appear here.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Weather data provided by Open-Meteo</p>
+            <p>Built with HTML, CSS and JavaScript.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
